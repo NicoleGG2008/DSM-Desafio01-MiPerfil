@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4EE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvResumenTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/resumen_title"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#5EA2A3"
+            android:layout_marginBottom="20dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFFFFF"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombres y apellidos:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#5EA2A3" />
+
+                <TextView
+                    android:id="@+id/tvNombres"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Correo electrónico:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#5EA2A3" />
+
+                <TextView
+                    android:id="@+id/tvCorreo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Teléfono:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#5EA2A3" />
+
+                <TextView
+                    android:id="@+id/tvTelefono"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fecha de nacimiento:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#5EA2A3" />
+
+                <TextView
+                    android:id="@+id/tvFecha"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dirección de residencia:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#5EA2A3" />
+
+                <TextView
+                    android:id="@+id/tvDireccion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Estado de la foto:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#5EA2A3" />
+
+                <TextView
+                    android:id="@+id/tvEstadoFoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/btnRegresarInicio"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/btn_regresar_inicio"
+            android:textAllCaps="false"
+            android:backgroundTint="#F8C8D4"
+            android:textColor="#2B2B2B"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnNuevoPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/btn_nuevo_perfil"
+            android:textAllCaps="false"
+            android:backgroundTint="#5EA2A3"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>

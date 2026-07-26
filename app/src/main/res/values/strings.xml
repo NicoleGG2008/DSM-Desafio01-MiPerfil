@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Mi Perfil</string>
+
+    <!-- Bienvenida -->
+    <string name="welcome_title">¡Bienvenido a Mi Perfil!</string>
+    <string name="welcome_subtitle">Crea y guarda tu perfil personal.</string>
+    <string name="btn_iniciar">Iniciar</string>
+
+    <!-- Registration -->
+    <string name="registro_title">Registro de Perfil</string>
+    <string name="hint_nombres">Nombres y apellidos</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Número de teléfono</string>
+    <string name="hint_fecha">Fecha de nacimiento (dd/mm/aaaa)</string>
+    <string name="hint_direccion">Dirección de residencia</string>
+    <string name="btn_tomar_foto">Tomar Foto</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="permiso_camara_concedido">Permiso para cámara concedido. ¡Foto tomada!</string>
+    <string name="permiso_camara_denegado">No se puede acceder a la cámara. Permiso denegado.</string>
+    <string name="permiso_camara_requerido">Permiso para acceder a la cámara es requerido por esta App para tomar la foto de perfil.</string>
+
+    <!-- Summary -->
+    <string name="resumen_title">Perfil Guardado</string>
+    <string name="btn_regresar_inicio">Regresar al inicio</string>
+    <string name="btn_nuevo_perfil">Nuevo perfil</string>
+</resources>
